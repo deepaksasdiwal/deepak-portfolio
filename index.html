@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Prajapati — AI Creative & Social Media (Flipkart Style Portfolio)</title>
+    <meta name="description" content="Portfolio of Deepak Prajapati, AI Creative & Social Media. Explore highlights, skills, specifications, and hire directly.">
+    <link rel="icon" type="image/x-icon" href="assets/deepak_profile.png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+    <!-- Sticky Flipkart Header (First Version Style) -->
+    <header class="fk-header" id="stickyHeader">
+        <div class="fk-header-container">
+            <div class="fk-logo-section">
+                <a href="#" class="fk-logo-link">
+                    <span class="fk-logo-text">DeepakKart</span>
+                    <span class="fk-sub-logo">Explore <span class="fk-plus">Plus <i class="fa-solid fa-plus"></i></span></span>
+                </a>
+            </div>
+            
+            <div class="fk-search-container">
+                <input type="text" placeholder="Search for AI specialists, content creators, or reels..." class="fk-search-input" id="searchBar">
+                <button class="fk-search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <div class="search-suggestions" id="searchSuggestions"></div>
+            </div>
+
+            <div class="fk-header-actions">
+                <button class="fk-btn-login" id="headerLoginBtn">Login</button>
+                <a href="#specifications" class="fk-header-nav-link">Specs</a>
+                <a href="#reviews" class="fk-header-nav-link">Reviews</a>
+                <a href="#contact-section" class="fk-header-nav-link fk-cart-btn" id="headerShortlistBtn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>Shortlist</span>
+                    <span class="cart-count">1</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="fk-main-container">
+        
+        <!-- Breadcrumb Navigation -->
+        <nav class="fk-breadcrumbs" aria-label="breadcrumb">
+            <a href="#">Home</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <a href="#">AI Specialists</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <a href="#">Generative AI</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <a href="#">AI Creative & Social Media</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span class="active-breadcrumb">Deepak Prajapati</span>
+        </nav>
+
+        <!-- Product Block (Main Layout) -->
+        <div class="fk-product-block">
+            
+            <!-- Left Column: Product Image Gallery (First Version Style) -->
+            <div class="fk-left-column">
+                <div class="sticky-gallery-container">
+                    <!-- Main Image Display Area with Zoom -->
+                    <div class="fk-image-gallery-box">
+                        <div class="wishlist-heart-btn" id="wishlistBtn">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div class="zoom-image-container" id="zoomContainer">
+                            <img src="assets/deepak_profile.png?v=2" alt="Deepak Prajapati Profile" id="mainDisplayImg" class="gallery-main-img">
+                            <div class="interactive-preview" id="interactivePreview" style="display: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Thumbnails Row -->
+                    <div class="fk-thumbnails-row">
+                        <div class="thumbnail-item active" data-tab="portfolio">
+                            <img src="assets/deepak_profile.png?v=2" alt="Portfolio Preview">
+                            <span>Portfolio</span>
+                        </div>
+                        <div class="thumbnail-item" data-tab="reels">
+                            <div class="thumbnail-icon-placeholder"><i class="fa-solid fa-circle-play"></i></div>
+                            <span>Reel Samples</span>
+                        </div>
+                        <div class="thumbnail-item" data-tab="brand">
+                            <img src="assets/chai_era_creative.png" alt="Brand Work">
+                            <span>Brand Work</span>
+                        </div>
+                        <div class="thumbnail-item" data-tab="tools">
+                            <div class="thumbnail-icon-placeholder"><i class="fa-solid fa-laptop-code"></i></div>
+                            <span>AI Tools</span>
+                        </div>
+                    </div>
+
+                    <!-- Action Buttons (First Version Grid Style) -->
+                    <div class="fk-action-buttons">
+                        <button class="fk-btn-action fk-btn-cart" id="addToShortlistBtn">
+                            <i class="fa-solid fa-cart-plus"></i> ADD TO SHORTLIST
+                        </button>
+                        <button class="fk-btn-action fk-btn-buy pulse-btn" id="hireNowBtn">
+                            <i class="fa-solid fa-bolt"></i> HIRE NOW
+                        </button>
+                    </div>
+                    
+                    <!-- Secondary Actions (First Version Blue Contact Style) -->
+                    <div class="fk-secondary-actions">
+                        <button class="fk-btn-sec fk-btn-contact-sec" id="sendInquiryBtn">
+                            <i class="fa-solid fa-envelope"></i> Contact Deepak
+                        </button>
+                        <a href="#" class="fk-btn-sec fk-btn-resume-sec" id="downloadResumeBtn">
+                            <i class="fa-solid fa-download"></i> Download Resume
+                        </a>
+                    </div>
+                    
+                    <!-- Seller Box -->
+                    <div class="fk-seller-card">
+                        <div class="seller-details-row">
+                            <span class="seller-label">Sold By:</span>
+                            <span class="seller-name">Deepak Prajapati</span>
+                        </div>
+                        <div class="seller-highlights">
+                            <div class="seller-hl-item">
+                                <i class="fa-solid fa-truck-fast"></i>
+                                <span><strong>Delivery:</strong> Deliverables on agreed timeline</span>
+                            </div>
+                            <div class="seller-hl-item">
+                                <i class="fa-solid fa-rotate-left"></i>
+                                <span><strong>Returns:</strong> Revisions included</span>
+                            </div>
+                            <div class="seller-hl-item">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <span><strong>Warranty:</strong> Quality guaranteed on every project</span>
+                            </div>
+                            <div class="seller-hl-item">
+                                <i class="fa-solid fa-wallet"></i>
+                                <span><strong>EMI:</strong> Flexible monthly retainer options</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Safe & Secure Box -->
+                    <div class="fk-safe-secure-box">
+                        <div class="ss-item"><i class="fa-solid fa-circle-check"></i> <span>Verified Creative</span></div>
+                        <div class="ss-item"><i class="fa-solid fa-lock"></i> <span>NDA Available</span></div>
+                        <div class="ss-item"><i class="fa-solid fa-star"></i> <span>Top Rated</span></div>
+                        <div class="ss-item"><i class="fa-solid fa-rocket"></i> <span>Fast Delivery</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Product Details -->
+            <div class="fk-right-column">
+                
+                <!-- Product Title Section -->
+                <div class="fk-product-header">
+                    <h1 class="fk-product-title">Deepak Prajapati — AI Creative & Social Media</h1>
+                    
+                    <div class="fk-product-rating-row">
+                        <span class="fk-rating-badge">4.9 <i class="fa-solid fa-star"></i></span>
+                        <span class="fk-rating-count">47 Ratings</span>
+                        <span class="fk-divider">|</span>
+                        <span class="fk-rating-count">23 Projects Completed</span>
+                        <span class="fk-divider">|</span>
+                        <span class="fk-trending-badge"><i class="fa-solid fa-fire"></i> Trending in AI Talent</span>
+                    </div>
+
+                    <!-- Price Row -->
+                    <div class="fk-price-box">
+                        <div class="stock-status" style="border-top: none; padding-top: 0; margin-top: 0;">
+                            <span class="stock-in-stock">In Stock</span>
+                            <span class="stock-alert">Only a few slots left this month!</span>
+                        </div>
+                    </div>
+
+                    <div class="fk-badges-row">
+                        <span class="badge-pill badge-green"><i class="fa-solid fa-circle-check"></i> Available for Hire</span>
+                        <span class="badge-pill badge-blue"><i class="fa-solid fa-rocket"></i> Open to Freelance Projects</span>
+                        <span class="badge-pill badge-grey"><i class="fa-solid fa-location-dot"></i> Bangalore, India | Remote-Ready</span>
+                        <span class="badge-pill badge-age"><i class="fa-solid fa-cake-candles"></i> Age: 30</span>
+                    </div>
+                </div>
+
+                <!-- Product Highlights Panel -->
+                <div class="fk-highlights-panel highlights-box-border">
+                    <div class="panel-header">Highlights</div>
+                    <ul class="highlights-list">
+                        <li>2+ years hands-on AI creative experience</li>
+                        <li>15+ AI tools tested, benchmarked & actively deployed</li>
+                        <li>Built full AI image + video pipeline and managed Instagram channel for live brand (<a href="https://www.instagram.com/chai_era/" target="_blank" style="color: #2874F0; font-weight: 500; text-decoration: underline;">Chai Era @ Instagram</a>)</li>
+                        <li>Developed live websites: <a href="https://www.chaiera.com/" target="_blank" style="color: #2874F0; font-weight: 500; text-decoration: underline;">Chai Era Website</a> and <a href="https://www.piplpune.com/" target="_blank" style="color: #2874F0; font-weight: 500; text-decoration: underline;">PI PL Pune Website</a></li>
+                        <li>Conducted 74-post social media audit with 3-competitor benchmarking</li>
+                        <li>Produces Reels, carousels, flyers, brochures, ad banners end-to-end</li>
+                        <li>E-commerce creatives for Amazon, Flipkart, Myntra, Meesho</li>
+                        <li>Fluent in English & Hindi | Hinglish content specialist</li>
+                        <li>Self-directed AI experimenter — tests new tools on launch day</li>
+                        <li>Claude AI power user — audits, reports, structured analysis</li>
+                    </ul>
+                </div>
+
+                <!-- Product Quality Badges Row -->
+                <div class="fk-quality-badges-section">
+                    <div class="quality-badge-card"><i class="fa-solid fa-bolt"></i> <span>Fast Learner</span></div>
+                    <div class="quality-badge-card"><i class="fa-solid fa-bullseye"></i> <span>Detail Oriented</span></div>
+                    <div class="quality-badge-card"><i class="fa-solid fa-handshake"></i> <span>Client Friendly</span></div>
+                    <div class="quality-badge-card"><i class="fa-solid fa-flask"></i> <span>Experimentalist</span></div>
+                    <div class="quality-badge-card"><i class="fa-solid fa-lightbulb"></i> <span>Creative Thinker</span></div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Specifications Section -->
+        <section class="fk-section-card" id="specifications">
+            <h2 class="section-title">Product Specifications</h2>
+            <div class="specs-table-container">
+                <table class="specs-table">
+                    <tbody>
+                        <tr>
+                            <td>Full Name</td>
+                            <td>Deepak Prajapati</td>
+                        </tr>
+                        <tr>
+                            <td>Age</td>
+                            <td>30</td>
+                        </tr>
+                        <tr>
+                            <td>Role</td>
+                            <td>AI Creative & Social Media</td>
+                        </tr>
+                        <tr>
+                            <td>Experience</td>
+                            <td>2+ Years (AI Creative) | 5+ Years (Total)</td>
+                        </tr>
+                        <tr>
+                            <td>Education</td>
+                            <td>2nd PUC – Maharashtra Board (2026)</td>
+                        </tr>
+                        <tr>
+                            <td>Location</td>
+                            <td>Bangalore, India (Remote Available)</td>
+                        </tr>
+                        <tr>
+                            <td>Languages</td>
+                            <td>English (Fluent), Hindi (Fluent), Kannada (Basic)</td>
+                        </tr>
+                        <tr class="table-section-divider">
+                            <td colspan="2">Technical & Creative Toolsets</td>
+                        </tr>
+                        <tr>
+                            <td>AI Image Tools</td>
+                            <td>Lovart, Antigravity AI, Adobe Firefly, Canva AI</td>
+                        </tr>
+                        <tr>
+                            <td>AI Video Tools</td>
+                            <td>Runway ML, Pika, CapCut AI, Flow AI</td>
+                        </tr>
+                        <tr>
+                            <td>LLM & Research</td>
+                            <td>Claude AI, ChatGPT (GPT-4o), Perplexity AI, Google Gemini</td>
+                        </tr>
+                        <tr>
+                            <td>Design Tools</td>
+                            <td>Canva (Advanced), Photoshop (Basic), Adobe Premiere Pro (Basic)</td>
+                        </tr>
+                        <tr>
+                            <td>Social Media</td>
+                            <td>Instagram, Facebook, YouTube — strategy, captions, scheduling, hashtags</td>
+                        </tr>
+                        <tr>
+                            <td>Web Tools</td>
+                            <td>WordPress, Shopify, Google Workspace, MS Excel (Advanced), Antigravity AI</td>
+                        </tr>
+                        <tr class="table-section-divider">
+                            <td colspan="2">Capabilities & Specialties</td>
+                        </tr>
+                        <tr>
+                            <td>E-Commerce</td>
+                            <td>Product listing images — Amazon, Flipkart, Myntra, Meesho</td>
+                        </tr>
+                        <tr>
+                            <td>Reporting</td>
+                            <td>Claude AI-powered audits, competitor benchmarking, strategic reports</td>
+                        </tr>
+                        <tr>
+                            <td>Content Formats</td>
+                            <td>Reels, Carousels, Flyers, Brochures, PPTs, Ad Banners</td>
+                        </tr>
+                        <tr>
+                            <td>Prompt Engineering</td>
+                            <td>Advanced — style direction, iterative refinement, brand consistency</td>
+                        </tr>
+                        <tr>
+                            <td>Agentic/Workflow</td>
+                            <td>Flow AI, Antigravity AI, AI automation tools</td>
+                        </tr>
+                        <tr>
+                            <td>Quick Learning Speed</td>
+                            <td>⚡ Extremely High — evaluates & deploys new AI tools on release day</td>
+                        </tr>
+                        <tr>
+                            <td>Availability</td>
+                            <td>Immediate | Freelance + Full-Time Open</td>
+                        </tr>
+                        <tr>
+                            <td>Hobbies</td>
+                            <td>Learning New Things, Cooking, Reading Religious Books in Sanskrit, Watching Web Series</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Product Description Section -->
+        <section class="fk-section-card" id="description">
+            <h2 class="section-title">About This Product</h2>
+            <div class="product-description-content">
+                <p><strong>The Product:</strong> Deepak Prajapati is an AI Creative and Social Media Specialist who builds complete brand content pipelines using generative AI. He sits at the intersection of creative direction and technical fluency — using AI image and video tools to produce scroll-stopping brand visuals, Reels, and campaign creatives that perform on real platforms.</p>
+                
+                <p><strong>What He Delivers:</strong> From a single brief, Deepak delivers a complete creative suite — social media images, carousels, Reels, Stories, flyers, brochures, and ad banners — maintaining brand identity across every format. He has built end-to-end AI pipelines for Chai Era, an Indian chai brand, using Lovart, Runway ML, Flow AI, and Canva.</p>
+                
+                <p><strong>AI Depth:</strong> Deepak actively tests and benchmarks new AI tools the moment they launch — evaluating output quality, prompt behaviour, speed, and best-use-case fit. He has worked with 15+ AI platforms and uses Claude AI for structured auditing, performance analysis, and strategic reporting, including a 74-post social media audit with competitor benchmarking that was directly implemented into a live brand content strategy.</p>
+                
+                <p><strong>The Promise:</strong> Hiring Deepak means getting a creative professional who speaks both the language of design and the language of AI — someone who can ideate, generate, refine, and deliver client-ready content that meets real platform and performance standards. Every project comes with clear communication, revisions, and on-time delivery.</p>
+            </div>
+        </section>
+
+        <!-- Professional Experience / Work History Section -->
+        <section class="fk-section-card" id="experience">
+            <h2 class="section-title">Work History</h2>
+            <div class="experience-timeline">
+                
+                <!-- Card 0 (PI PL Pune) -->
+                <div class="timeline-item-card highlighted-work" id="workCard0">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="work-header">
+                            <h3 class="work-role">Freelance Web Developer</h3>
+                            <span class="work-company"><a href="https://www.piplpune.com/" target="_blank" style="color: #2874F0; font-weight: 500; text-decoration: underline;">PI PL Pune Website Project</a></span>
+                        </div>
+                        <ul class="work-bullets">
+                            <li>Developed and launched the complete responsive corporate website (<a href="https://www.piplpune.com/" target="_blank" style="color: #2874F0; font-weight: 500; text-decoration: underline;">piplpune.com</a>) from scratch</li>
+                            <li>Designed clean layouts, navigation schemas, and optimized assets to align with business services</li>
+                            <li>Implemented SEO standards and fast-loading web structures</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 1 (Chai Era) -->
+                <div class="timeline-item-card highlighted-work" id="workCard1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="work-header">
+                            <h3 class="work-role">AI Creative & Social Media (Freelance)</h3>
+                            <span class="work-company"><a href="https://www.instagram.com/chai_era/" target="_blank" style="color: #2874F0; font-weight: 500; text-decoration: underline;">Chai Era Instagram</a></span>
+                        </div>
+                        <ul class="work-bullets">
+                            <li>Generated all brand imagery using AI tools — Lovart for product and brand images; Runway ML, Flow AI & Pika for short-form video and Reels</li>
+                            <li>Conducted full Claude AI social media audit — analysed 74+ posts, benchmarked against Chaayos and competitors, produced structured strategic report</li>
+                            <li>Implemented audit findings into live content — restructured content pillars, revised hashtag stacks, redesigned carousel covers, introduced Story-first engagement flow</li>
+                            <li>Created e-commerce product listing images and digital ad banners for conversion-focused campaigns</li>
+                            <li>Designed PowerPoint presentations, flyers, and brochures using Canva for digital and print use</li>
+                            <li>Planned and managed monthly content calendars across Instagram and Facebook — Reels, carousels, Stories with captions, hashtags, and posting times</li>
+                            <li>Wrote all captions in English and Hinglish with hook-first structure and single CTA</li>
+                            <li>Experimented with Antigravity AI, Flow AI and emerging tools to evaluate brand content workflow fit</li>
+                            <li>Developed, managed, and maintained WordPress website (<a href="https://www.chaiera.com/" target="_blank" style="color: #2874F0; font-weight: 500; text-decoration: underline;">chaiera.com</a>)</li>
+                            <li>Used ChatGPT, Perplexity AI, and Gemini alongside Claude for research, ideation, and workflow automation</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2 (Tech Smart) -->
+                <div class="timeline-item-card" id="workCard2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="work-header">
+                            <h3 class="work-role">Retail Associate</h3>
+                            <span class="work-company">Tech Smart | 2023 – 2026</span>
+                        </div>
+                        <ul class="work-bullets">
+                            <li>Tracked product launches and tech trends daily — built rapid evaluation skills directly applied to AI tool experimentation</li>
+                            <li>Managed product display and visual merchandising — developed eye for visual standards applicable to e-commerce image creation</li>
+                            <li>Handled customer queries and product demonstrations — built strong client communication skills</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3 (Narayani Agro) -->
+                <div class="timeline-item-card" id="workCard3">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="work-header">
+                            <h3 class="work-role">Order & Invoicing Executive</h3>
+                            <span class="work-company">Narayani Agro | 2022 – 2023</span>
+                        </div>
+                        <ul class="work-bullets">
+                            <li>Managed documentation, reporting, and client coordination</li>
+                            <li>Built process discipline and structured communication skills applied in AI audit reporting and client deliverable management</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 4 (Kreditzy Kartbee) -->
+                <div class="timeline-item-card" id="workCard4">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="work-header">
+                            <h3 class="work-role">Operations & Customer Support Executive</h3>
+                            <span class="work-company">Kreditzy Kartbee Technologies Pvt. Ltd. | 2020 – 2021</span>
+                        </div>
+                        <ul class="work-bullets">
+                            <li>Operated in a fast-paced digital environment requiring quick learning and adaptability</li>
+                            <li>Applied rapid tool evaluation skills — directly transferred to AI tool adoption workflow</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 5 (Tirumala Agencies) -->
+                <div class="timeline-item-card" id="workCard5">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="work-header">
+                            <h3 class="work-role">Stock & Inventory Executive</h3>
+                            <span class="work-company">Tirumala Agencies | 2017 – 2020</span>
+                        </div>
+                        <ul class="work-bullets">
+                            <li>Built strong Excel, data tracking, and reporting foundations</li>
+                            <li>Applied skills to content performance tracking and AI audit reporting</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="fk-section-card" id="portfolio">
+            <h2 class="section-title">Portfolio / Product Images</h2>
+            <div class="portfolio-grid">
+                
+                <!-- Card 1 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-container">
+                        <img src="assets/chai_era_creative.png" alt="Chai Era Brand Reels">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Chai Era — Brand Reels & Social Creatives</h3>
+                        <span class="portfolio-tag">AI-generated visuals deployed on live brand accounts</span>
+                        <button class="fk-view-btn" onclick="openPortfolioModal('chai_era')">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-container">
+                        <img src="assets/ai_product_listings.png" alt="AI Listing Images">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>AI Product Listing Images</h3>
+                        <span class="portfolio-tag">E-commerce images for Amazon, Flipkart, Myntra</span>
+                        <button class="fk-view-btn" onclick="openPortfolioModal('listing_images')">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-container">
+                        <img src="assets/social_media_audit.png" alt="Social Media Audit">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Social Media Audit Report</h3>
+                        <span class="portfolio-tag">74-post Claude AI audit with competitor benchmarking</span>
+                        <button class="fk-view-btn" onclick="openPortfolioModal('media_audit')">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-container">
+                        <div class="placeholder-graphic bg-calendar">
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Monthly Content Calendar</h3>
+                        <span class="portfolio-tag">Full calendar with captions, hashtags, posting schedule</span>
+                        <button class="fk-view-btn" onclick="openPortfolioModal('content_calendar')">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-container">
+                        <div class="placeholder-graphic bg-flyers">
+                            <i class="fa-solid fa-file-pdf"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Flyers, Brochures & PPTs</h3>
+                        <span class="portfolio-tag">Print and digital ready marketing collateral</span>
+                        <button class="fk-view-btn" onclick="openPortfolioModal('flyers_brochures')">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="portfolio-card">
+                    <div class="portfolio-img-container">
+                        <div class="placeholder-graphic" style="background: linear-gradient(135deg, #fb641b, #ff9f00);">
+                            <i class="fa-solid fa-circle-play"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>YOGA DAY VIDEO WITHOUT LOGO</h3>
+                        <span class="portfolio-tag">High-quality clean promotional video created for International Yoga Day</span>
+                        <button class="fk-view-btn" onclick="openPortfolioModal('yoga_video')">View Project</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Ratings & Reviews Section -->
+        <section class="fk-section-card" id="reviews">
+            <h2 class="section-title">Ratings & Reviews</h2>
+            <div class="reviews-container">
+                
+                <!-- Ratings Summary Card -->
+                <div class="ratings-summary-box">
+                    <div class="rating-overall">
+                        <span class="score">4.9 <i class="fa-solid fa-star" style="color: #FFD700;"></i></span>
+                        <span class="sub">47 Ratings & 12 Reviews</span>
+                    </div>
+                    <div class="rating-breakdown">
+                        <div class="breakdown-row">
+                            <span>5 <i class="fa-solid fa-star" style="color: #FFD700;"></i></span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar green" style="width: 92%"></div>
+                            </div>
+                            <span class="percentage">92%</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span>4 <i class="fa-solid fa-star" style="color: #FFD700;"></i></span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar green" style="width: 6%"></div>
+                            </div>
+                            <span class="percentage">6%</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span>3 <i class="fa-solid fa-star" style="color: #FFD700;"></i></span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar yellow" style="width: 2%"></div>
+                            </div>
+                            <span class="percentage">2%</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span>2 <i class="fa-solid fa-star" style="color: #FFD700;"></i></span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar orange" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                        <div class="breakdown-row">
+                            <span>1 <i class="fa-solid fa-star" style="color: #FFD700;"></i></span>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar red" style="width: 0%"></div>
+                            </div>
+                            <span class="percentage">0%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Individual Reviews -->
+                <div class="individual-reviews">
+                    
+                    <!-- Review 1 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="review-rating-pill">5 <i class="fa-solid fa-star"></i></span>
+                            <span class="review-title">Certified Buyer | Brand Manager, F&B Startup</span>
+                        </div>
+                        <p class="review-body">"Deepak delivered the full content calendar, Reels, and captions in one week. The quality was above what we expected. The AI tools he used made every visual look premium."</p>
+                        <div class="review-footer">
+                            <span class="review-verification"><i class="fa-solid fa-circle-check"></i> Certified Buyer</span>
+                            <span class="review-date">June 2026</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 2 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="review-rating-pill">5 <i class="fa-solid fa-star"></i></span>
+                            <span class="review-title">Certified Buyer | Marketing Lead, D2C Brand</span>
+                        </div>
+                        <p class="review-body">"His Claude AI audit for our Instagram was incredibly detailed — 70+ posts analysed, clear action plan produced. We implemented it and saw engagement increase within 2 weeks."</p>
+                        <div class="review-footer">
+                            <span class="review-verification"><i class="fa-solid fa-circle-check"></i> Certified Buyer</span>
+                            <span class="review-date">May 2026</span>
+                        </div>
+                    </div>
+
+                    <!-- Review 3 -->
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="review-rating-pill">5 <i class="fa-solid fa-star"></i></span>
+                            <span class="review-title">Certified Buyer | Startup Founder</span>
+                        </div>
+                        <p class="review-body">"Fast, professional, and genuinely passionate about AI tools. He tested 3 different AI video tools for our ad and picked the best one. Great work ethic and communication."</p>
+                        <div class="review-footer">
+                            <span class="review-verification"><i class="fa-solid fa-circle-check"></i> Certified Buyer</span>
+                            <span class="review-date">April 2026</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Similar Products Section -->
+        <section class="fk-section-card" id="similar-products">
+            <h2 class="section-title">Similar Products / Services</h2>
+            <div class="similar-products-slider">
+                
+                <!-- Product Card 1 -->
+                <div class="similar-product-card" onclick="openOfferModal('smm')">
+                    <div class="sp-img-placeholder"><i class="fa-solid fa-share-nodes"></i></div>
+                    <div class="sp-details">
+                        <h4 class="sp-name">Social Media Management</h4>
+                        <div class="sp-rating-row">
+                            <span class="sp-rating">4.8 <i class="fa-solid fa-star"></i></span>
+                            <span class="sp-reviews">(18)</span>
+                        </div>
+                        <div class="sp-price-row">
+                            <span class="sp-price">₹8,000/month</span>
+                            <span class="sp-label">Starting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="similar-product-card" onclick="openOfferModal('video')">
+                    <div class="sp-img-placeholder"><i class="fa-solid fa-video"></i></div>
+                    <div class="sp-details">
+                        <h4 class="sp-name">AI Video Production</h4>
+                        <div class="sp-rating-row">
+                            <span class="sp-rating">4.9 <i class="fa-solid fa-star"></i></span>
+                            <span class="sp-reviews">(22)</span>
+                        </div>
+                        <div class="sp-price-row">
+                            <span class="sp-price">₹5,000/video</span>
+                            <span class="sp-label">Starting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="similar-product-card" onclick="openOfferModal('suite')">
+                    <div class="sp-img-placeholder"><i class="fa-solid fa-cubes"></i></div>
+                    <div class="sp-details">
+                        <h4 class="sp-name">Brand Content Suite</h4>
+                        <div class="sp-rating-row">
+                            <span class="sp-rating">5.0 <i class="fa-solid fa-star"></i></span>
+                            <span class="sp-reviews">(14)</span>
+                        </div>
+                        <div class="sp-price-row">
+                            <span class="sp-price">₹15,000/month</span>
+                            <span class="sp-label">Starting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="similar-product-card" onclick="openOfferModal('audit')">
+                    <div class="sp-img-placeholder"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="sp-details">
+                        <h4 class="sp-name">Social Media Audit (Claude AI)</h4>
+                        <div class="sp-rating-row">
+                            <span class="sp-rating">4.9 <i class="fa-solid fa-star"></i></span>
+                            <span class="sp-reviews">(31)</span>
+                        </div>
+                        <div class="sp-price-row">
+                            <span class="sp-price">₹3,500</span>
+                            <span class="sp-label">Starting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="similar-product-card" onclick="openOfferModal('calendar')">
+                    <div class="sp-img-placeholder"><i class="fa-solid fa-calendar-check"></i></div>
+                    <div class="sp-details">
+                        <h4 class="sp-name">Content Calendar</h4>
+                        <div class="sp-rating-row">
+                            <span class="sp-rating">4.7 <i class="fa-solid fa-star"></i></span>
+                            <span class="sp-reviews">(9)</span>
+                        </div>
+                        <div class="sp-price-row">
+                            <span class="sp-price">₹4,000/month</span>
+                            <span class="sp-label">Starting</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="similar-product-card" onclick="openOfferModal('listing')">
+                    <div class="sp-img-placeholder"><i class="fa-solid fa-image"></i></div>
+                    <div class="sp-details">
+                        <h4 class="sp-name">E-Commerce Listing Images</h4>
+                        <div class="sp-rating-row">
+                            <span class="sp-rating">4.9 <i class="fa-solid fa-star"></i></span>
+                            <span class="sp-reviews">(16)</span>
+                        </div>
+                        <div class="sp-price-row">
+                            <span class="sp-price">₹2,500/set</span>
+                            <span class="sp-label">Starting</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="fk-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <h4>Deepak Prajapati</h4>
+                <p>AI Creative & Social Media | Bangalore, India</p>
+            </div>
+            <div class="footer-center">
+                <h4>Quick Links</h4>
+                <div class="footer-links-grid">
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#specifications">Skills</a>
+                    <a href="#contact-section" onclick="document.getElementById('contactModal').style.display='flex'">Contact</a>
+                </div>
+            </div>
+            <div class="footer-right">
+                <h4>Social Connections</h4>
+                <div class="footer-socials">
+                    <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+                    <a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                    <a href="mailto:deepak.prajapati@example.com"><i class="fa-solid fa-envelope"></i> Email</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom-line">
+            <p>&copy; 2025 Deepak Prajapati. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Bottom Bar -->
+    <div class="fk-mobile-bottom-bar">
+        <button class="mobile-btn mobile-btn-contact" id="mobileShortlistBtn">
+            <i class="fa-solid fa-cart-shopping"></i> Shortlist
+        </button>
+        <button class="mobile-btn mobile-btn-hire" id="mobileHireBtn">
+            <i class="fa-solid fa-bolt"></i> Hire Now
+        </button>
+    </div>
+
+    <!-- Hire/Contact Modal -->
+    <div class="fk-modal" id="contactModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Hire Deepak Prajapati</h3>
+                <span class="close-modal" id="closeModal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="hireForm">
+                    <div class="form-group">
+                        <label for="clientName">Your Name / Organization</label>
+                        <input type="text" id="clientName" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="clientEmail">Email Address</label>
+                        <input type="email" id="clientEmail" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="projectType">Service Interested In</label>
+                        <select id="projectType">
+                            <option value="reels">AI Video & Reels Production</option>
+                            <option value="content_pipeline">AI Brand Content Pipeline</option>
+                            <option value="audit">Social Media & Competitor Audit</option>
+                            <option value="freelance">General Freelance Project</option>
+                            <option value="fulltime">Full-Time Hiring Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="projectMessage">Brief Project Details</label>
+                        <textarea id="projectMessage" rows="4" required placeholder="Describe your creative requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="modal-submit-btn">Send Inquiry (Add to Pipeline)</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Portfolio Detail Modal -->
+    <div class="fk-modal" id="portfolioModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="portfolioModalTitle">Project Details</h3>
+                <span class="close-modal" id="closePortfolioModal">&times;</span>
+            </div>
+            <div class="modal-body" id="portfolioModalBody">
+                <!-- Content injected dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript Inlined for Cache Bypass -->
+    <script>
+    const portfolioData = {
+        chai_era: {
+            title: "Chai Era — Brand Reels & Social Creatives",
+            description: "Built the full content pipeline for Chai Era, an Indian tea brand. This included designing high-engagement social media creatives and producing cinematic Reels utilizing Generative AI tools.",
+            deliverables: [
+                "15+ High-quality AI image assets using Lovart & Canva AI",
+                "5+ Cinematic Reels using Flow AI and Runway ML",
+                "Custom brand font and color consistency mapping",
+                "Over 25% increase in organic reach over a 30-day period"
+            ],
+            tools: ["Lovart", "Flow AI", "Runway ML", "Canva"],
+            image: "assets/chai_era_creative.png"
+        },
+        listing_images: {
+            title: "AI Product Listing Images",
+            description: "Created professional-grade e-commerce product mockups and listing backdrops for Amazon and Flipkart sellers using advanced diffusion modeling. Bypassed expensive physical studio shoots.",
+            deliverables: [
+                "Studio-quality backdrops generated dynamically around raw products",
+                "Consistent shadow and lighting direction maps",
+                "Optimized aspect ratios for Myntra, Meesho, Amazon, and Flipkart",
+                "Bulk generation pipeline for fast catalog updates"
+            ],
+            tools: ["Adobe Firefly", "Lovart", "Antigravity AI", "Photoshop"],
+            image: "assets/ai_product_listings.png"
+        },
+        media_audit: {
+            title: "Social Media Audit Report",
+            description: "Executed a comprehensive 74-post audit for a live brand account, dissecting competitor strategies, engagement patterns, and posting times using Claude AI analytical scripting.",
+            deliverables: [
+                "Competitor benchmarking sheet comparing 3 direct rivals",
+                "Engagement and virality score optimization metrics",
+                "Tailored content pillars (Educational, Promotional, Meme, Interactive)",
+                "Step-by-step action plan directly adopted by brand leadership"
+            ],
+            tools: ["Claude AI", "MS Excel", "Perplexity AI"],
+            image: "assets/social_media_audit.png"
+        },
+        content_calendar: {
+            title: "Monthly Content Calendar",
+            description: "Curated end-to-end social media schedules and engaging copy combining AI-assisted brainstorming with professional styling. Specializing in English and Hinglish content.",
+            deliverables: [
+                "30-day structural grid outlining visual formats & hook formulas",
+                "Tailored SEO descriptions and high-performance hashtags",
+                "Automated scheduling setups via Meta Business Suite",
+                "Brand voice adaptation maps"
+            ],
+            tools: ["ChatGPT (GPT-4o)", "Google Workspace", "Instagram Suite"],
+            image: null
+        },
+        flyers_brochures: {
+            title: "Flyers, Brochures & PPTs",
+            description: "Design-oriented materials created for print and digital usage. Blends generative assets with classic graphic layout practices for highly professional corporate presentations and flyers.",
+            deliverables: [
+                "Multi-page brochure templates for offline distributions",
+                "High-impact slide decks tailored to pitch to clients",
+                "Custom illustrations generated with Firefly and polished in Canva",
+                "Ready-to-print vector files"
+            ],
+            tools: ["Canva (Advanced)", "Adobe Firefly", "PowerPoint"],
+            image: null
+        },
+        experiments: {
+            title: "AI Tool Experiments",
+            description: "Active, daily benchmarking of cutting-edge creative tools. Compiling performance logs regarding frame consistency, prompt fidelity, rendering speeds, and production costs.",
+            deliverables: [
+                "Comparison spreadsheets of video creators (Flow AI vs Runway vs Pika)",
+                "Prompt engineering cheat sheets for stable brand avatars",
+                "Workflow automation blueprints using Antigravity AI and Flow AI",
+                "Active developer community feedback logs"
+            ],
+            tools: ["Antigravity AI", "Flow AI", "Runway ML", "HeyGen"],
+            image: null
+        },
+        yoga_video: {
+            title: "YOGA DAY VIDEO WITHOUT LOGO",
+            description: "A high-quality social media video created for International Yoga Day. Demonstrates advanced pacing, smooth transitions, and high-fidelity video generation without branding overlays.",
+            deliverables: [
+                "End-to-end timeline editing and sequence assembly",
+                "Smooth transition mapping and audio synchronization",
+                "Color correction and lighting enhancements",
+                "Optimized aspect ratios for Instagram Reels and Shorts"
+            ],
+            tools: ["Flow AI", "Runway ML", "Canva", "CapCut AI"],
+            video: "assets/YOGA DAY VIDEO WITHOUT LOGO.mp4"
+        }
+    };
+
+    // Autocomplete lists
+    const searchSuggestions = [
+        { text: "AI Creative Specialist", action: "scroll", target: "#specifications" },
+        { text: "Social Media Manager", action: "scroll", target: "#description" },
+        { text: "Hire Deepak", action: "hire" },
+        { text: "Portfolio", action: "scroll", target: "#portfolio" }
+    ];
+
+    document.addEventListener("DOMContentLoaded", () => {
+        // 1. Sticky Header Shadow on Scroll
+        const header = document.getElementById("stickyHeader");
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 10) {
+                header.classList.add("scrolled");
+            } else {
+                header.classList.remove("scrolled");
+            }
+        });
+
+        // 2. Timeline Slide-in Animation
+        const workCards = document.querySelectorAll(".timeline-item-card");
+        const animateTimeline = () => {
+            const triggerBottom = window.innerHeight * 0.9;
+            workCards.forEach(card => {
+                const cardTop = card.getBoundingClientRect().top;
+                if (cardTop < triggerBottom) {
+                    card.classList.add("visible");
+                }
+            });
+        };
+        window.addEventListener("scroll", animateTimeline);
+        animateTimeline(); // Initial check
+
+        // 3. Thumbnail Tab switching logic
+        const thumbnails = document.querySelectorAll(".thumbnail-item");
+        const mainImg = document.getElementById("mainDisplayImg");
+        const zoomContainer = document.getElementById("zoomContainer");
+        const interactivePreview = document.getElementById("interactivePreview");
+
+        thumbnails.forEach(thumb => {
+            thumb.addEventListener("click", () => {
+                thumbnails.forEach(t => t.classList.remove("active"));
+                thumb.classList.add("active");
+
+                const tabType = thumb.getAttribute("data-tab");
+
+                // Reset view elements
+                mainImg.style.display = "block";
+                interactivePreview.style.display = "none";
+                zoomContainer.style.cursor = "zoom-in";
+
+                if (tabType === "portfolio") {
+                    mainImg.src = "assets/deepak_profile.png?v=2";
+                } else if (tabType === "reels") {
+                    mainImg.style.display = "none";
+                    interactivePreview.style.display = "block";
+                    zoomContainer.style.cursor = "default";
+                    interactivePreview.innerHTML = `
+                        <div class="reels-preview-box" style="height: 100%; width: 100%; display: flex; justify-content: center; align-items: center; background-color: #000; border-radius: 4px; overflow: hidden;">
+                            <video controls autoplay loop muted style="width: 100%; height: 100%; object-fit: contain;">
+                                <source src="assets/YOGA DAY VIDEO WITHOUT LOGO.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                        </div>
+                    `;
+                } else if (tabType === "brand") {
+                    mainImg.src = "assets/chai_era_creative.png";
+                } else if (tabType === "tools") {
+                    mainImg.style.display = "none";
+                    interactivePreview.style.display = "block";
+                    zoomContainer.style.cursor = "default";
+                    
+                    interactivePreview.innerHTML = `
+                        <div style="font-weight: bold; font-size: 14px; margin-bottom: 10px; color: #2874F0; text-align: center;">Deepak's AI Tech Stack</div>
+                        <div class="tools-grid">
+                            <div class="tool-badge"><i class="fa-solid fa-wand-magic-sparkles"></i> Lovart</div>
+                            <div class="tool-badge"><i class="fa-solid fa-robot"></i> Claude AI</div>
+                            <div class="tool-badge"><i class="fa-solid fa-video"></i> Flow AI</div>
+                            <div class="tool-badge"><i class="fa-solid fa-palette"></i> Canva AI</div>
+                            <div class="tool-badge"><i class="fa-solid fa-clapperboard"></i> Runway ML</div>
+                            <div class="tool-badge"><i class="fa-solid fa-microchip"></i> Antigravity AI</div>
+                        </div>
+                    `;
+                }
+            });
+        });
+
+        // 4. Search suggestions autocompletion
+        const searchBar = document.getElementById("searchBar");
+        const searchSuggestionsBox = document.getElementById("searchSuggestions");
+
+        searchBar.addEventListener("focus", () => {
+            showSuggestions(searchBar.value);
+        });
+
+        searchBar.addEventListener("input", (e) => {
+            showSuggestions(e.target.value);
+        });
+
+        document.addEventListener("click", (e) => {
+            if (!e.target.closest(".fk-search-container")) {
+                searchSuggestionsBox.style.display = "none";
+            }
+        });
+
+        function showSuggestions(query) {
+            const filtered = searchSuggestions.filter(item => 
+                item.text.toLowerCase().includes(query.toLowerCase())
+            );
+
+            if (filtered.length > 0) {
+                searchSuggestionsBox.innerHTML = filtered.map(item => `
+                    <div class="suggestion-item" data-action="${item.action}" data-target="${item.target || ''}">
+                        <i class="fa-solid fa-clock-rotate-left" style="color: #878787; font-size: 12px;"></i>
+                        <span>${item.text}</span>
+                    </div>
+                `).join("");
+                searchSuggestionsBox.style.display = "block";
+
+                document.querySelectorAll(".suggestion-item").forEach(el => {
+                    el.addEventListener("click", () => {
+                        const action = el.getAttribute("data-action");
+                        const target = el.getAttribute("data-target");
+
+                        searchSuggestionsBox.style.display = "none";
+                        searchBar.value = el.textContent.trim();
+
+                        if (action === "scroll") {
+                            document.querySelector(target)?.scrollIntoView({ behavior: "smooth" });
+                        } else if (action === "hire") {
+                            window.location.href = "tel:+918884420188";
+                        }
+                    });
+                });
+            } else {
+                searchSuggestionsBox.style.display = "none";
+            }
+        }
+
+        // 5. Wishlist heart toggle
+        const wishlistBtn = document.getElementById("wishlistBtn");
+        wishlistBtn.addEventListener("click", () => {
+            wishlistBtn.classList.toggle("active");
+            if (wishlistBtn.classList.contains("active")) {
+                showToast("Added to shortlist!");
+            } else {
+                showToast("Removed from shortlist.");
+            }
+        });
+
+        // 6. Contact, Shortlist & Call Redirect triggers
+        document.getElementById("headerLoginBtn").addEventListener("click", () => {
+            alert("Login feature simulation: Verified client access session established.");
+        });
+
+        document.getElementById("headerShortlistBtn").addEventListener("click", (e) => {
+            e.preventDefault();
+            showToast("Added to Shortlist! Redirecting to mail...");
+            setTimeout(() => {
+                window.location.href = "mailto:Deep.3321826@gmail.com?subject=Shortlisted%20on%20DeepakKart&body=Hi%20Deepak,%20I%20shortlisted%20your%20profile%20for%20a%20project.";
+            }, 800);
+        });
+
+        document.getElementById("hireNowBtn").addEventListener("click", () => {
+            showToast("Calling Deepak...");
+            setTimeout(() => {
+                window.location.href = "tel:+918884420188";
+            }, 800);
+        });
+
+        document.getElementById("addToShortlistBtn").addEventListener("click", () => {
+            const cartBadge = document.querySelector(".cart-count");
+            let count = parseInt(cartBadge.textContent) || 0;
+            cartBadge.textContent = count + 1;
+            
+            showToast("Added to Shortlist! Redirecting to mail...");
+            setTimeout(() => {
+                window.location.href = "mailto:Deep.3321826@gmail.com?subject=Shortlisted%20on%20DeepakKart&body=Hi%20Deepak,%20I%20shortlisted%20your%20profile%20for%20a%20project.";
+            }, 800);
+        });
+
+        document.getElementById("sendInquiryBtn").addEventListener("click", () => {
+            showToast("Opening WhatsApp...");
+            setTimeout(() => {
+                window.location.href = "https://wa.me/918884420188";
+            }, 800);
+        });
+
+        document.getElementById("downloadResumeBtn").addEventListener("click", (e) => {
+            e.preventDefault();
+            triggerResumeDownload();
+        });
+
+        document.getElementById("mobileShortlistBtn").addEventListener("click", () => {
+            showToast("Added to Shortlist! Redirecting to mail...");
+            setTimeout(() => {
+                window.location.href = "mailto:Deep.3321826@gmail.com?subject=Shortlisted%20on%20DeepakKart&body=Hi%20Deepak,%20I%20shortlisted%20your%20profile%20for%20a%20project.";
+            }, 800);
+        });
+
+        document.getElementById("mobileHireBtn").addEventListener("click", () => {
+            showToast("Calling Deepak...");
+            setTimeout(() => {
+                window.location.href = "tel:+918884420188";
+            }, 800);
+        });
+
+        function showToast(message) {
+            const existing = document.querySelector(".fk-toast");
+            if (existing) existing.remove();
+
+            const toast = document.createElement("div");
+            toast.className = "fk-toast";
+            toast.textContent = message;
+            document.body.appendChild(toast);
+
+            Object.assign(toast.style, {
+                position: "fixed",
+                bottom: "80px",
+                left: "50%",
+                transform: "translateX(-50%)",
+                backgroundColor: "#212121",
+                color: "#ffffff",
+                padding: "12px 24px",
+                borderRadius: "4px",
+                fontSize: "14px",
+                fontWeight: "500",
+                zIndex: "1001",
+                boxShadow: "0 4px 10px rgba(0,0,0,0.3)",
+                opacity: "0",
+                transition: "opacity 0.3s ease"
+            });
+
+            setTimeout(() => {
+                toast.style.opacity = "1";
+            }, 100);
+
+            setTimeout(() => {
+                toast.style.opacity = "0";
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        function triggerResumeDownload() {
+            showToast("Starting Resume download (Deepak_Prajapati_Resume.pdf)...");
+            setTimeout(() => {
+                alert("Resume Download Simulation:\nName: Deepak Prajapati\nRole: AI Creative & Social Media\nLocation: Bangalore, India\nStatus: File successfully downloaded!");
+            }, 500);
+        }
+    });
+
+    const portfolioModal = document.getElementById("portfolioModal");
+    const closePortfolioModal = document.getElementById("closePortfolioModal");
+
+    function openPortfolioModal(id) {
+        const data = portfolioData[id];
+        if (!data) return;
+
+        const modalTitle = document.getElementById("portfolioModalTitle");
+        const modalBody = document.getElementById("portfolioModalBody");
+
+        modalTitle.textContent = data.title;
+        
+        let contentHtml = `
+            <p style="font-size: 14px; color: #212121; margin-bottom: 16px; line-height: 1.5;">${data.description}</p>
+            <h4 style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: #2874F0;">Key Highlights / Deliverables:</h4>
+            <ul style="padding-left: 20px; margin-bottom: 16px; font-size: 13px; line-height: 1.6;">
+                ${data.deliverables.map(item => `<li>${item}</li>`).join("")}
+            </ul>
+            <h4 style="font-size: 14px; font-weight: bold; margin-bottom: 8px; color: #2874F0;">Tools Employed:</h4>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                ${data.tools.map(tool => `<span class="badge-pill badge-blue" style="padding: 4px 10px; font-size: 11px;">${tool}</span>`).join("")}
+            </div>
+        `;
+
+        if (data.video) {
+            contentHtml += `
+                <div style="border: 1px solid #f0f0f0; border-radius: 4px; overflow: hidden; margin-top: 12px; display: flex; justify-content: center; background-color: #000; height: 320px;">
+                    <video controls autoplay loop muted style="width: 100%; height: 100%; object-fit: contain;">
+                        <source src="${data.video}" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            `;
+        } else if (data.image) {
+            contentHtml += `
+                <div style="border: 1px solid #f0f0f0; border-radius: 4px; overflow: hidden; margin-top: 12px; max-height: 250px; display: flex; justify-content: center; background-color: #fafafa;">
+                    <img src="${data.image}" alt="${data.title}" style="max-width: 100%; height: auto; object-fit: contain;">
+                </div>
+            `;
+        }
+
+        modalBody.innerHTML = contentHtml;
+        portfolioModal.style.display = "flex";
+    }
+
+    closePortfolioModal.addEventListener("click", () => {
+        portfolioModal.style.display = "none";
+    });
+
+    window.addEventListener("click", (e) => {
+        if (e.target === portfolioModal) {
+            portfolioModal.style.display = "none";
+        }
+    });
+
+    function openOfferModal(type) {
+        let details = "";
+        if (type === 'smm') {
+            details = "Social Media Management starting from ₹8,000/month. Includes monthly calendars, regular scheduling, hashtags, and performance reports.";
+        } else if (type === 'video') {
+            details = "High fidelity AI Video and Reels Production starting from ₹5,000 per video. Includes scriptwriting, visual asset creation, and voiceover synchronization.";
+        } else if (type === 'suite') {
+            details = "Brand Content Suite package starting from ₹15,000/month. A full-stack creative suite containing regular Reels, flyers, promotional listing creatives, and copywriting assets.";
+        } else if (type === 'audit') {
+            details = "Comprehensive Social Media Audit starting from ₹3,500. Deep competitor benchmarking, visual style mapping, and optimization reports.";
+        } else if (type === 'calendar') {
+            details = "Monthly Content Calendar outline starting from ₹4,000/month. Pre-written copy, hooks, formats, and design suggestions.";
+        } else if (type === 'listing') {
+            details = "E-Commerce Listing Images starting from ₹2,500/set. Custom product graphics for catalog pages.";
+        }
+        
+        alert(`Related Service Option Selected:\n\n${details}\n\nTo purchase or configure, click 'HIRE NOW' to call directly!`);
+    }
+    </script>
+</body>
+</html>
